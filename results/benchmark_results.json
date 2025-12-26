@@ -1,0 +1,32 @@
+{
+    "num_sequences": 1999,
+    "query_length": 50,
+    "avg_sequence_length": 610.8329164582291,
+    "num_cores": 8,
+    "results": {
+        "sequential": {
+            "time": 35.755289448999974,
+            "score": 53,
+            "speedup": 1.0,
+            "efficiency": 100.0
+        },
+        "parallel_pool": {
+            "time": 21.72552443299901,
+            "score": 53,
+            "speedup": 1.6457733648395196,
+            "efficiency": 41.14433412098799
+        },
+        "parallel_async": {
+            "time": 22.252611407000586,
+            "score": 53,
+            "speedup": 1.6067907175043508,
+            "efficiency": 40.16976793760877
+        },
+        "parallel_chunked": {
+            "time": 31.44150339100088,
+            "score": 53,
+            "speedup": 1.1372003750696533,
+            "efficiency": 28.43000937674133
+        }
+    }
+}
